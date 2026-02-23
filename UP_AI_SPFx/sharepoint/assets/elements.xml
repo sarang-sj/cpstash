@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <CustomAction
+        Title="SidebarAgent"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ClientSideComponentId="4c6e29f2-7eee-4f9f-bbd2-20c8859d0ba2"
+        ClientSideComponentProperties="{
+            &quot;appClientId&quot;: &quot;eada7b75-a1d6-4d54-81af-303a3777b9d3&quot;,
+            &quot;tenantId&quot;: &quot;7cb0c4de-dcda-46e8-86bf-cc21971a8555&quot;,
+            &quot;environmentId&quot;: &quot;YOUR_ENVIRONMENT_ID&quot;,
+            &quot;agentIdentifier&quot;: &quot;YOUR_AGENT_IDENTIFIER&quot;,
+            &quot;directConnectUrl&quot;: &quot;https://930722de80e4e2d59ef1f51c77e883.1c.environment.api.powerplatform.com/copilotstudio/dataverse-backed/authenticated/bots/wup_upAiOldConnector/conversations?api-version=2022-03-01-preview&quot;,
+            &quot;showTyping&quot;: true,
+            &quot;headerBackgroundColor&quot;: &quot;white&quot;,
+            &quot;agentTitle&quot;: &quot;UP AI&quot;,
+            &quot;greetingMessage&quot;: &quot;Hi! I'm UP AI. Say hello to get started!&quot;,
+            &quot;launcherImageUrl&quot;: &quot;https://wheelsuppartnersllc.sharepoint.com/:i:/r/sites/Copilot-Dev/Shared%20Documents/UP_AI_30kb.png?csf=1&amp;web=1&amp;e=1NB60z&quot;
+        }">
+    </CustomAction>
+</Elements>
